@@ -4,6 +4,7 @@ extends Node3D
 
 var number : int = 0;
 var currentCount : float = 0;
+var animState : int = 0;
 
 
 func _ready():
@@ -27,9 +28,19 @@ func _process(delta: float):
 	
 	if currentCount >= 1:
 		print(number);
-		
+		animState = (animState + 1) % 4;
 		number = 0;
 		
 		currentCount = 0;
+		
+		match animState:
+			0:
+				animation_player.play("idle");
+			1:
+				animation_player.play("run");
+			2: animation_player.play("walk");
+			3: animation_player.play("dance");
+			
+			
 	
 	
