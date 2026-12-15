@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://co53v81lhbgce"
+path="res://.godot/imported/Flag_Small_Blue.obj-28adc9e404d382b8a9ec85f258980973.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Flag_Small_Blue.obj-28adc9e404d382b8a9ec85f258980973.mesh"]
+
+source_file="res://Assets/Medieval Assets/OBJ_OP/Flags And Banners/Flags/Flag_Small_Blue.obj"
+dest_files=["res://.godot/imported/Flag_Small_Blue.obj-28adc9e404d382b8a9ec85f258980973.mesh", "res://.godot/imported/Flag_Small_Blue.obj-28adc9e404d382b8a9ec85f258980973.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

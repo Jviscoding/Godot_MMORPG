@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bffu1h2ot1byn"]
+
+[ext_resource type="PackedScene" uid="uid://dhp445i1yd88c" path="res://Assets/Blocky-Characters-FREE-Sample-8/GLB/blocky_01_hero.glb" id="1_4sk6r"]
+[ext_resource type="PackedScene" uid="uid://coc7cosruhlgk" path="res://Assets/Medieval Assets/GTLF/Bridges/Bridge_Big_Body.glb" id="2_jsxkq"]
+
+[node name="blocky_01_hero" unique_id=969943246 instance=ExtResource("1_4sk6r")]
+
+[node name="Bridge_Big_Body3" parent="." index="2" unique_id=1635916793 instance=ExtResource("2_jsxkq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -12)

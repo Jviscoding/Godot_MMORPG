@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cttrj055yqvnu"
+path="res://.godot/imported/Flag_Large_Red.obj-33805e797041aaf60daee4144eb0335d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Flag_Large_Red.obj-33805e797041aaf60daee4144eb0335d.mesh"]
+
+source_file="res://Assets/Medieval Assets/OBJ_OP/Flags And Banners/Flags/Flag_Large_Red.obj"
+dest_files=["res://.godot/imported/Flag_Large_Red.obj-33805e797041aaf60daee4144eb0335d.mesh", "res://.godot/imported/Flag_Large_Red.obj-33805e797041aaf60daee4144eb0335d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dhtsh7u8nw8cc"]
+
+[ext_resource type="PackedScene" uid="uid://coc7cosruhlgk" path="res://Assets/Medieval Assets/GTLF/Bridges/Bridge_Big_Body.glb" id="1_chd1r"]
+[ext_resource type="PackedScene" uid="uid://dhp445i1yd88c" path="res://Assets/Blocky-Characters-FREE-Sample-8/GLB/blocky_01_hero.glb" id="2_nr24b"]
+[ext_resource type="Script" uid="uid://cwqnxfq3qti5v" path="res://Scripts/PhotonManager.gd" id="2_s8m3g"]
+[ext_resource type="Script" uid="uid://db2m804g7trsc" path="res://Scripts/character.gd" id="3_s8m3g"]
+
+[node name="Node3D" type="Node3D" unique_id=768649365]
+
+[node name="Bridge_Big_Body2" parent="." unique_id=1635916793 instance=ExtResource("1_chd1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7, 9)
+
+[node name="Bridge_Big_Body3" parent="." unique_id=636583583 instance=ExtResource("1_chd1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7, -3)
+
+[node name="Bridge_Big_Body4" parent="." unique_id=1516021474 instance=ExtResource("1_chd1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7, -15)
+
+[node name="Bridge_Big_Body5" parent="." unique_id=630397442 instance=ExtResource("1_chd1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7, -27)
+
+[node name="Bridge_Big_Body6" parent="." unique_id=909675534 instance=ExtResource("1_chd1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7, -51)
+
+[node name="Bridge_Big_Body7" parent="." unique_id=62786402 instance=ExtResource("1_chd1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7, -39)
+
+[node name="blocky_01_hero" parent="." unique_id=969943246 instance=ExtResource("2_nr24b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 17, -79)
+script = ExtResource("3_s8m3g")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=649017711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 18, -76)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=67674108]
+transform = Transform3D(0.8660254, 0.35355338, -0.35355338, 0, 0.70710677, 0.70710677, 0.5, -0.6123724, 0.6123724, -29, 20, -72)
+light_color = Color(0.43420023, 0.48555326, 1, 1)
+light_energy = 1.18
+shadow_enabled = true
+
+[node name="PhotonManager" type="Node" parent="." unique_id=1038018087]
+script = ExtResource("2_s8m3g")

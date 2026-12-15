@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cta134a7le0ua"
+path="res://.godot/imported/Lamp_Wall.obj-5dd3426f28ccd4a6f2373125e35709c2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Lamp_Wall.obj-5dd3426f28ccd4a6f2373125e35709c2.mesh"]
+
+source_file="res://Assets/Medieval Assets/OBJ_OP/Lamps/Lamp_Wall.obj"
+dest_files=["res://.godot/imported/Lamp_Wall.obj-5dd3426f28ccd4a6f2373125e35709c2.mesh", "res://.godot/imported/Lamp_Wall.obj-5dd3426f28ccd4a6f2373125e35709c2.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
